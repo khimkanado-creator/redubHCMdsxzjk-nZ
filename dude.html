@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heavy Demo Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS (can be heavy) -->
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      background: #f0f0f0;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+      height: 100vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-shadow: 1px 1px 5px black;
+    }
+
+    h1 {
+      font-size: 4em;
+      animation: fadeInDown 2s ease-out;
+    }
+
+    p {
+      font-size: 1.5em;
+      max-width: 600px;
+      text-align: center;
+    }
+
+    section {
+      padding: 50px;
+      background-color: white;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    video {
+      width: 100%;
+      max-width: 800px;
+      border: 5px solid #333;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    footer {
+      background: #222;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Welcome to My Heavy Site</h1>
+    <p>Experience slow load times, large media, and rich web content.</p>
+  </header>
+
+  <section>
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1602524819931-7d8f2f0e3b83?auto=format&fit=crop&w=600" alt="Pic 1">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600" alt="Pic 2">
+      <img src="https://images.unsplash.com/photo-1612832020839-089b2c29c47e?auto=format&fit=crop&w=600" alt="Pic 3">
+    </div>
+  </section>
+
+  <section>
+    <h2>Embedded Video</h2>
+    <video controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </section>
+
+  <section>
+    <h2>JavaScript Interactivity</h2>
+    <p>Click the button to see a message:</p>
+    <button onclick="showMessage()" style="padding: 10px 20px; font-size: 16px;">Click Me</button>
+    <p id="message" style="color: green; font-weight: bold;"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HeavySite Inc. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage() {
+      document.getElementById('message').innerText = "Thanks for clicking! This site is heavy, isn't it?";
+    }
+  </script>
+</body>
+</html>
